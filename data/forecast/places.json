@@ -1,0 +1,670 @@
+[
+ {
+  "id": "whistler",
+  "cc": "CA",
+  "lat": 50.1163,
+  "lon": -122.9574,
+  "bands": [
+   {
+    "name": "Base",
+    "elev": 675
+   },
+   {
+    "name": "Middle",
+    "elev": 1480
+   },
+   {
+    "name": "Summit",
+    "elev": 2285
+   }
+  ],
+  "model": "gem"
+ },
+ {
+  "id": "cypress",
+  "cc": "CA",
+  "lat": 49.396,
+  "lon": -123.204,
+  "bands": [
+   {
+    "name": "Base",
+    "elev": 850
+   },
+   {
+    "name": "Middle",
+    "elev": 1150
+   },
+   {
+    "name": "Summit",
+    "elev": 1440
+   }
+  ],
+  "model": "gem"
+ },
+ {
+  "id": "grouse",
+  "cc": "CA",
+  "lat": 49.38,
+  "lon": -123.083,
+  "bands": [
+   {
+    "name": "Base",
+    "elev": 300
+   },
+   {
+    "name": "Middle",
+    "elev": 770
+   },
+   {
+    "name": "Summit",
+    "elev": 1230
+   }
+  ],
+  "model": "gem"
+ },
+ {
+  "id": "seymour",
+  "cc": "CA",
+  "lat": 49.368,
+  "lon": -122.947,
+  "bands": [
+   {
+    "name": "Base",
+    "elev": 1015
+   },
+   {
+    "name": "Middle",
+    "elev": 1140
+   },
+   {
+    "name": "Summit",
+    "elev": 1255
+   }
+  ],
+  "model": "gem"
+ },
+ {
+  "id": "mtwashington",
+  "cc": "CA",
+  "lat": 49.742,
+  "lon": -125.304,
+  "bands": [
+   {
+    "name": "Base",
+    "elev": 1080
+   },
+   {
+    "name": "Middle",
+    "elev": 1340
+   },
+   {
+    "name": "Summit",
+    "elev": 1590
+   }
+  ],
+  "model": "gem"
+ },
+ {
+  "id": "sunpeaks",
+  "cc": "CA",
+  "lat": 50.884,
+  "lon": -119.886,
+  "bands": [
+   {
+    "name": "Base",
+    "elev": 1255
+   },
+   {
+    "name": "Middle",
+    "elev": 1700
+   },
+   {
+    "name": "Summit",
+    "elev": 2152
+   }
+  ],
+  "model": "gem"
+ },
+ {
+  "id": "silverstar",
+  "cc": "CA",
+  "lat": 50.36,
+  "lon": -119.06,
+  "bands": [
+   {
+    "name": "Base",
+    "elev": 1155
+   },
+   {
+    "name": "Middle",
+    "elev": 1540
+   },
+   {
+    "name": "Summit",
+    "elev": 1915
+   }
+  ],
+  "model": "gem"
+ },
+ {
+  "id": "revelstoke",
+  "cc": "CA",
+  "lat": 50.958,
+  "lon": -118.163,
+  "bands": [
+   {
+    "name": "Base",
+    "elev": 512
+   },
+   {
+    "name": "Middle",
+    "elev": 1370
+   },
+   {
+    "name": "Summit",
+    "elev": 2225
+   }
+  ],
+  "model": "gem"
+ },
+ {
+  "id": "kickinghorse",
+  "cc": "CA",
+  "lat": 51.298,
+  "lon": -117.048,
+  "bands": [
+   {
+    "name": "Base",
+    "elev": 1190
+   },
+   {
+    "name": "Middle",
+    "elev": 1820
+   },
+   {
+    "name": "Summit",
+    "elev": 2450
+   }
+  ],
+  "model": "gem"
+ },
+ {
+  "id": "redmountain",
+  "cc": "CA",
+  "lat": 49.103,
+  "lon": -117.846,
+  "bands": [
+   {
+    "name": "Base",
+    "elev": 1185
+   },
+   {
+    "name": "Middle",
+    "elev": 1630
+   },
+   {
+    "name": "Summit",
+    "elev": 2075
+   }
+  ],
+  "model": "gem"
+ },
+ {
+  "id": "whitewater",
+  "cc": "CA",
+  "lat": 49.444,
+  "lon": -117.152,
+  "bands": [
+   {
+    "name": "Base",
+    "elev": 1640
+   },
+   {
+    "name": "Middle",
+    "elev": 1900
+   },
+   {
+    "name": "Summit",
+    "elev": 2160
+   }
+  ],
+  "model": "gem"
+ },
+ {
+  "id": "fernie",
+  "cc": "CA",
+  "lat": 49.463,
+  "lon": -115.087,
+  "bands": [
+   {
+    "name": "Base",
+    "elev": 1100
+   },
+   {
+    "name": "Middle",
+    "elev": 1630
+   },
+   {
+    "name": "Summit",
+    "elev": 2160
+   }
+  ],
+  "model": "gem"
+ },
+ {
+  "id": "lakelouise",
+  "cc": "CA",
+  "lat": 51.443,
+  "lon": -116.162,
+  "bands": [
+   {
+    "name": "Base",
+    "elev": 1645
+   },
+   {
+    "name": "Middle",
+    "elev": 2140
+   },
+   {
+    "name": "Summit",
+    "elev": 2635
+   }
+  ],
+  "model": "gem"
+ },
+ {
+  "id": "sunshine",
+  "cc": "CA",
+  "lat": 51.115,
+  "lon": -115.763,
+  "bands": [
+   {
+    "name": "Base",
+    "elev": 1660
+   },
+   {
+    "name": "Middle",
+    "elev": 2200
+   },
+   {
+    "name": "Summit",
+    "elev": 2730
+   }
+  ],
+  "model": "gem"
+ },
+ {
+  "id": "tremblant",
+  "cc": "CA",
+  "lat": 46.209,
+  "lon": -74.585,
+  "bands": [
+   {
+    "name": "Base",
+    "elev": 265
+   },
+   {
+    "name": "Middle",
+    "elev": 570
+   },
+   {
+    "name": "Summit",
+    "elev": 875
+   }
+  ],
+  "model": "gem"
+ },
+ {
+  "id": "stevens",
+  "cc": "US",
+  "lat": 47.745,
+  "lon": -121.089,
+  "bands": [
+   {
+    "name": "Base",
+    "elev": 1165
+   },
+   {
+    "name": "Middle",
+    "elev": 1470
+   },
+   {
+    "name": "Summit",
+    "elev": 1782
+   }
+  ],
+  "model": "gfs"
+ },
+ {
+  "id": "palisades",
+  "cc": "US",
+  "lat": 39.19,
+  "lon": -120.24,
+  "bands": [
+   {
+    "name": "Base",
+    "elev": 1890
+   },
+   {
+    "name": "Middle",
+    "elev": 2320
+   },
+   {
+    "name": "Summit",
+    "elev": 2758
+   }
+  ],
+  "model": "gfs"
+ },
+ {
+  "id": "mammoth",
+  "cc": "US",
+  "lat": 37.642,
+  "lon": -119.03,
+  "bands": [
+   {
+    "name": "Base",
+    "elev": 2424
+   },
+   {
+    "name": "Middle",
+    "elev": 2900
+   },
+   {
+    "name": "Summit",
+    "elev": 3369
+   }
+  ],
+  "model": "gfs"
+ },
+ {
+  "id": "heavenly",
+  "cc": "US",
+  "lat": 38.94,
+  "lon": -119.935,
+  "bands": [
+   {
+    "name": "Base",
+    "elev": 1995
+   },
+   {
+    "name": "Middle",
+    "elev": 2530
+   },
+   {
+    "name": "Summit",
+    "elev": 3068
+   }
+  ],
+  "model": "gfs"
+ },
+ {
+  "id": "parkcity",
+  "cc": "US",
+  "lat": 40.654338,
+  "lon": -111.548735,
+  "bands": [
+   {
+    "name": "Lowest mapped run",
+    "elev": 2101.2
+   },
+   {
+    "name": "Middle terrain",
+    "elev": 2570
+   },
+   {
+    "name": "Highest mapped run",
+    "elev": 3040.9
+   }
+  ],
+  "model": "gfs",
+  "timezone": "America/Denver",
+  "terrain": true
+ },
+ {
+  "id": "alta",
+  "cc": "US",
+  "lat": 40.577496,
+  "lon": -111.628259,
+  "bands": [
+   {
+    "name": "Lowest mapped run",
+    "elev": 2602.4
+   },
+   {
+    "name": "Middle terrain",
+    "elev": 2910
+   },
+   {
+    "name": "Highest mapped run",
+    "elev": 3216.7
+   }
+  ],
+  "model": "gfs",
+  "timezone": "America/Denver",
+  "terrain": true
+ },
+ {
+  "id": "snowbird",
+  "cc": "US",
+  "lat": 40.566549,
+  "lon": -111.652311,
+  "bands": [
+   {
+    "name": "Lowest mapped run",
+    "elev": 2365
+   },
+   {
+    "name": "Middle terrain",
+    "elev": 2850
+   },
+   {
+    "name": "Highest mapped run",
+    "elev": 3339.6
+   }
+  ],
+  "model": "gfs",
+  "timezone": "America/Denver",
+  "terrain": true
+ },
+ {
+  "id": "jacksonhole",
+  "cc": "US",
+  "lat": 43.594869,
+  "lon": -110.849454,
+  "bands": [
+   {
+    "name": "Lowest mapped run",
+    "elev": 1928.8
+   },
+   {
+    "name": "Middle terrain",
+    "elev": 2550
+   },
+   {
+    "name": "Highest mapped run",
+    "elev": 3169.2
+   }
+  ],
+  "model": "gfs",
+  "timezone": "America/Denver",
+  "terrain": true
+ },
+ {
+  "id": "vail",
+  "cc": "US",
+  "lat": 39.602969,
+  "lon": -106.350741,
+  "bands": [
+   {
+    "name": "Lowest mapped run",
+    "elev": 2451.7
+   },
+   {
+    "name": "Middle terrain",
+    "elev": 2990
+   },
+   {
+    "name": "Highest mapped run",
+    "elev": 3525.5
+   }
+  ],
+  "model": "gfs",
+  "timezone": "America/Denver",
+  "terrain": true
+ },
+ {
+  "id": "breckenridge",
+  "cc": "US",
+  "lat": 39.475489,
+  "lon": -106.07823,
+  "bands": [
+   {
+    "name": "Lowest mapped run",
+    "elev": 2918
+   },
+   {
+    "name": "Middle terrain",
+    "elev": 3400
+   },
+   {
+    "name": "Highest mapped run",
+    "elev": 3891.1
+   }
+  ],
+  "model": "gfs",
+  "timezone": "America/Denver",
+  "terrain": true
+ },
+ {
+  "id": "steamboat",
+  "cc": "US",
+  "lat": 40.453879,
+  "lon": -106.775179,
+  "bands": [
+   {
+    "name": "Lowest mapped run",
+    "elev": 2102.1
+   },
+   {
+    "name": "Middle terrain",
+    "elev": 2660
+   },
+   {
+    "name": "Highest mapped run",
+    "elev": 3212.9
+   }
+  ],
+  "model": "gfs",
+  "timezone": "America/Denver",
+  "terrain": true
+ },
+ {
+  "id": "telluride",
+  "cc": "US",
+  "lat": 37.921239,
+  "lon": -107.846779,
+  "bands": [
+   {
+    "name": "Lowest mapped run",
+    "elev": 2662
+   },
+   {
+    "name": "Middle terrain",
+    "elev": 3240
+   },
+   {
+    "name": "Highest mapped run",
+    "elev": 3811.5
+   }
+  ],
+  "model": "gfs",
+  "timezone": "America/Denver",
+  "terrain": true
+ },
+ {
+  "id": "bigsky",
+  "cc": "US",
+  "lat": 45.284068,
+  "lon": -111.40869,
+  "bands": [
+   {
+    "name": "Lowest mapped run",
+    "elev": 2077.5
+   },
+   {
+    "name": "Middle terrain",
+    "elev": 2740
+   },
+   {
+    "name": "Highest mapped run",
+    "elev": 3402.2
+   }
+  ],
+  "model": "gfs",
+  "timezone": "America/Denver",
+  "terrain": true
+ },
+ {
+  "id": "na-us-vt-killington",
+  "cc": "US",
+  "lat": 43.61578,
+  "lon": -72.79988,
+  "bands": [
+   {
+    "name": "Lowest mapped run",
+    "elev": 356
+   },
+   {
+    "name": "Middle terrain",
+    "elev": 809
+   },
+   {
+    "name": "Highest mapped run",
+    "elev": 1262
+   }
+  ],
+  "model": "gfs",
+  "timezone": "America/New_York",
+  "basePoint": [
+   -72.7568,
+   43.61456
+  ],
+  "summitPoint": [
+   -72.81869,
+   43.60474
+  ],
+  "terrain": true
+ },
+ {
+  "id": "na-us-vt-stowe",
+  "cc": "US",
+  "lat": 44.52404,
+  "lon": -72.79502,
+  "bands": [
+   {
+    "name": "Lowest mapped run",
+    "elev": 400
+   },
+   {
+    "name": "Middle terrain",
+    "elev": 758
+   },
+   {
+    "name": "Highest mapped run",
+    "elev": 1116
+   }
+  ],
+  "model": "gfs",
+  "timezone": "America/New_York",
+  "basePoint": [
+   -72.76738,
+   44.51074
+  ],
+  "summitPoint": [
+   -72.81421,
+   44.53763
+  ],
+  "terrain": true
+ }
+]
