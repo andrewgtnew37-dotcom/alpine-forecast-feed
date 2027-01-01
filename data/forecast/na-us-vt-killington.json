@@ -1,1 +1,1 @@
-{"saved":1798722790360,"off":-18000,"model":"gfs","band":1,"day":{"date":"2026-12-31","open":true,"g":"maybe","bb":0,"why":[{"k":"why.strong_wind"},{"k":"why.clear"}],"better":null,"prec":0,"fresh":[0,0,0],"line":[0,0],"gust":18.7,"wind":"wind.3"},"snow":[[0,0,0],[0,0,0],[0,0,0]]}
+{"saved":1798775426796,"off":-18000,"model":"gfs","band":1,"day":{"date":"2027-01-01","open":true,"g":"worth","bb":0,"why":[{"k":"why.clear"}],"better":null,"prec":0,"fresh":[0,0,0],"line":[0,240],"gust":5,"wind":"wind.1"},"snow":[[0,0,0],[0,0,0.033],[0,0,2.4953333333333334]]}
